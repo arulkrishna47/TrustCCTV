@@ -1,0 +1,10 @@
+.venv/
+data/
+results/checkpoints/
+*.pth
+*.pt
+*.ckpt
+__pycache__/
+.ipynb_checkpoints/
+mlruns/
+.env
